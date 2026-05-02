@@ -1,0 +1,169 @@
+transaction_id,date,day_of_week,category,amount,budget_exceeded,payment_method,merchant,location,notes,is_recurring
+TXN0001,2025-03-04,Thursday,Food,899.38,Yes,Jazzcash,Local Dhaba,G-9,Office lunch,No
+TXN0002,2025-08-04,Tuesday,Transport,456.41,Yes,Cash,Fuel Station,Saddar,Evening out,Yes
+TXN0005,2025-05-04,Saturday,Food,614.46,No,Cash,Nandos,Islamabad,Lunch at work,No
+TXN0011,2025-06-04,Sunday,Entertainment,1639.5,Yes,Debit Card,Nueplex,Emporium Mall,Monthly subscription,No
+TXN0013,2025-09-01,Thursday,Food,250.79,No,Cash,Burns Road,Saddar,Weekly groceries,Yes
+TXN0015,2025-05-01,Sunday,Food,871.66,Yes,Cash,Al-Fatah,Blue Area,Snacks,No
+TXN0018,2025-06-03,Thursday,Shopping,2941.32,Yes,Debit Card,Gul Ahmed,Rawalpindi,Monthly groceries,No
+TXN0020,2025-08-03,Saturday,,344.34,No,Cash,Indrive,Airport Road,Airport drop,Yes
+TXN0023,2025-07-02,Friday,Food,420.33,No,Debit Card,Carrefour,G-9,Grocery shopping,Yes
+TXN0027,2025-10-03,Monday,Transport,255.58,No,Easypaisa,Local Rickshaw,Murree Road,Late night ride,Yes
+TXN0029,2025-04-02,Tuesday,Entertainment,1194.07,Yes,Credit Card,Bowling Arena,Islamabad,Gaming,No
+TXN0033,2025-03-02,Monday,Food,304.54,No,Cash,Nandos,Blue Area,Lunch at work,No
+TXN0036,2025-11-01,Saturday,Transport,201.99,No,Cash,Local Rickshaw,Islamabad,Evening out,No
+TXN0044,2025-09-04,Wednesday,Food,849.23,Yes,Cash,Pizza Hut,Blue Area,Grocery shopping,No
+TXN0045,2025-06-04,Sunday,Food,1156.04,Yes,Easypaisa,Kfc,G-9,,No
+TXN0046,2025-04-01,Saturday,Food,766.97,No,Easypaisa,Burns Road,Saddar,,No
+TXN0048,2025-08-01,Wednesday,Food,409.32,No,Cash,Pizza Hut,Rawalpindi,Snacks,No
+TXN0057,2025-12-04,Saturday,,1440.11,Yes,Credit Card,Games Area,Emporium Mall,Friends hangout,No
+TXN0062,2025-01-04,Tuesday,Food,750.95,No,Cash,Kfc,Saddar,,No
+TXN0065,2025-06-03,Thursday,Food,401.83,No,Jazzcash,Nandos,Saddar,Grocery shopping,No
+TXN0067,2025-03-02,Monday,Bills,4909.51,Yes,Bank Transfer,Jazz,Islamabad,Quarterly payment,Yes
+TXN0075,2025-03-02,Monday,Bills,4584.99,Yes,Bank Transfer,Water Bill,Home,Gas bill,No
+TXN0076,2025-03-04,Thursday,Entertainment,560.03,No,Jazzcash,Games Area,Packages Mall,Weekend outing,No
+TXN0080,2025-06-02,Thursday,Transport,319.31,No,Jazzcash,,Saddar,,No
+TXN0083,2025-03-04,Thursday,Bills,3319.06,Yes,Bank Transfer,Water Bill,Rawalpindi,Phone recharge,Yes
+TXN0089,2025-01-04,Tuesday,Food,746.16,No,Easypaisa,Nandos,Rawalpindi,Grocery shopping,No
+TXN0098,2025-06-01,Monday,Transport,226.09,No,Jazzcash,Bykea,Saddar,Office commute,No
+TXN0100,2025-01-02,Saturday,Shopping,3187.2,Yes,Easypaisa,Daraz,Daraz Online,Clothes,No
+TXN0102,2025-02-01,Thursday,Shopping,1149.65,No,Credit Card,Alkaram,Islamabad,Household items,Yes
+TXN0104,2025-01-02,Saturday,Transport,130.83,No,,Metro Bus,Saddar,,No
+TXN0108,2025-10-04,Thursday,Food,672.82,No,Cash,Nandos,Bahria Town,Evening snack,No
+TXN0109,2025-10-01,Friday,Food,714.54,No,Debit Card,Nandos,Blue Area,Snacks,Yes
+TXN0116,2025-07-03,Friday,Transport,472.19,Yes,Cash,Bykea,Saddar,Evening out,No
+TXN0118,2025-05-01,Sunday,Transport,205.67,No,Cash,Careem,Islamabad,,No
+TXN0119,2025-04-04,Friday,Food,452.46,No,Easypaisa,Subway,F-10 Markaz,Breakfast,No
+TXN0121,2025-09-04,Wednesday,Food,548.7,No,Jazzcash,Tandoor Hut,Islamabad,,No
+TXN0125,2025-10-03,Monday,Transport,184.52,No,Jazzcash,Metro Bus,Rawalpindi,,Yes
+TXN0128,2025-06-04,Sunday,Food,798.82,No,Cash,Carrefour,Blue Area,,No
+TXN0131,2025-08-02,Saturday,Food,299.93,No,Cash,Cheezious,Bahria Town,Lunch at work,Yes
+TXN0133,2025-03-01,Friday,Food,477.83,No,Debit Card,Nandos,Saddar,Lunch at work,Yes
+TXN0135,2025-10-04,Thursday,Food,943.77,Yes,Debit Card,Imtiaz Store,Dha,Breakfast,Yes
+TXN0136,2025-07-01,Tuesday,Entertainment,1396.63,Yes,Debit Card,Emporium Mall,Emporium Mall,,No
+TXN0137,2025-04-03,Tuesday,Entertainment,1021.43,Yes,Debit Card,Nueplex,Packages Mall,Monthly subscription,Yes
+TXN0139,2025-10-01,Friday,Food,490.51,No,,Al-Fatah,Rawalpindi,Lunch at work,No
+TXN0140,2025-05-03,Wednesday,Food,606.67,No,Easypaisa,Burns Road,G-9,Weekly groceries,No
+TXN0142,2025-12-02,Wednesday,Transport,445.63,Yes,Easypaisa,Indrive,Murree Road,Evening out,Yes
+TXN0143,2025-11-04,Friday,Food,247.79,No,Cash,Al-Fatah,G-9,Snacks,No
+TXN0144,2025-05-02,Wednesday,Transport,153.95,No,Cash,Metro Bus,Rawalpindi,Market trip,Yes
+TXN0154,2025-01-03,Saturday,Food,1016.43,Yes,Cash,Al-Fatah,F-10 Markaz,Breakfast,No
+TXN0157,2025-11-03,Tuesday,Food,427.13,No,Cash,Tandoor Hut,Saddar,Weekly groceries,No
+TXN0160,2025-01-04,Tuesday,Food,932.2,Yes,Cash,Burns Road,G-9,Snacks,No
+TXN0171,2025-01-04,Tuesday,Bills,3168.69,Yes,Jazzcash,Ptcl,Online,Internet bill,No
+TXN0172,2025-04-01,Saturday,Food,824.64,Yes,Easypaisa,Cheezious,Saddar,Lunch at work,No
+TXN0173,2025-12-01,Sunday,Food,769.0,No,Cash,Subway,Rawalpindi,Breakfast,No
+TXN0175,2025-11-02,Tuesday,Entertainment,625.18,No,Credit Card,Emporium Mall,F-7,Friends hangout,No
+TXN0176,2025-10-01,Friday,Food,297.18,No,Easypaisa,Nandos,Rawalpindi,Weekly groceries,Yes
+TXN0177,2025-10-03,Monday,Food,967.22,Yes,Jazzcash,,Islamabad,Lunch at work,No
+TXN0182,2025-05-03,Wednesday,Entertainment,303.75,No,Credit Card,Packages Mall,F-7,Weekend outing,No
+TXN0186,2025-05-02,Wednesday,Food,780.86,No,Easypaisa,Tandoor Hut,F-10 Markaz,Grocery shopping,No
+TXN0187,2025-03-02,Monday,Transport,341.22,No,Easypaisa,Careem,Rawalpindi,,No
+TXN0190,2025-03-02,Monday,,632.55,No,Easypaisa,Pizza Hut,G-9,Grocery shopping,No
+TXN0191,2025-03-01,Friday,Food,376.01,No,Cash,Subway,G-9,Breakfast,No
+TXN0194,2025-02-03,Sunday,Transport,368.78,No,Cash,Uber,Murree Road,Airport drop,No
+TXN0198,2025-03-03,Monday,Entertainment,1449.69,Yes,Credit Card,Cinepax,Emporium Mall,Movie night,No
+TXN0199,2025-03-02,Monday,Food,415.37,No,Cash,Kfc,G-9,Office lunch,No
+TXN0202,2025-03-04,Thursday,Food,948.87,Yes,Easypaisa,Nandos,Dha,,No
+TXN0203,2025-06-03,Thursday,Shopping,2941.32,Yes,Debit Card,Gul Ahmed,Rawalpindi,Monthly groceries,No
+TXN0205,2025-04-01,Saturday,Food,923.24,Yes,Easypaisa,Bakers Inn,F-10 Markaz,Grocery shopping,Yes
+TXN0213,2025-04-03,Tuesday,Shopping,1406.79,No,Credit Card,Carrefour,Rawalpindi,Household items,No
+TXN0214,2025-03-01,Friday,Food,811.65,Yes,Cash,Nandos,Dha,Snacks,No
+TXN0217,2025-06-03,Thursday,Transport,343.15,No,Jazzcash,Metro Bus,Saddar,Weekly fuel,No
+TXN0218,2025-08-01,Wednesday,Transport,247.69,No,Easypaisa,Bykea,Rawalpindi,Evening out,No
+TXN0225,2025-03-01,Friday,Food,975.13,Yes,Cash,Bakers Inn,Rawalpindi,,Yes
+TXN0226,2025-06-03,Thursday,Shopping,2646.87,Yes,Cash,Alkaram,Islamabad,,Yes
+TXN0229,2025-07-02,Friday,Food,630.17,No,Cash,Imtiaz Store,Rawalpindi,Dinner with family,No
+TXN0231,2025-03-04,Thursday,Entertainment,560.03,No,Jazzcash,Games Area,Packages Mall,Weekend outing,No
+TXN0234,2025-01-02,Saturday,Shopping,1236.33,No,Cash,Zara,Saddar,Birthday gift,No
+TXN0236,2025-07-02,Friday,Transport,130.99,No,Easypaisa,Wagon,Saddar,Office commute,No
+TXN0238,2025-08-03,Saturday,Transport,358.92,No,Jazzcash,Careem,Airport Road,Evening out,No
+TXN0239,2025-12-04,Saturday,Entertainment,1537.65,Yes,Debit Card,Cinepax,Packages Mall,Monthly subscription,No
+TXN0241,2025-04-03,Tuesday,Shopping,1877.94,No,Credit Card,Zara,Saddar,,No
+TXN0243,2025-01-02,Saturday,Food,591.07,No,Easypaisa,Mcdonald'S,Rawalpindi,,No
+TXN0250,2025-02-03,Sunday,Entertainment,386.15,No,Credit Card,Games Area,Blue Area,Family trip,Yes
+TXN0253,2025-11-04,Friday,Shopping,2037.46,Yes,Credit Card,Outfitters,Daraz Online,Eid shopping,No
+TXN0255,2025-07-03,Friday,Food,398.03,No,Easypaisa,Nandos,Bahria Town,Breakfast,Yes
+TXN0259,2025-11-02,Tuesday,Entertainment,737.51,No,Cash,Cinepax,F-7,Family trip,No
+TXN0261,2025-03-01,Friday,Transport,403.86,Yes,Jazzcash,Careem,Rawalpindi,Evening out,Yes
+TXN0267,2025-04-03,Tuesday,Entertainment,1245.63,Yes,Credit Card,Bowling Arena,Emporium Mall,Friends hangout,Yes
+TXN0269,2025-08-02,Saturday,Entertainment,815.84,No,Debit Card,Emporium Mall,Packages Mall,Gaming,No
+TXN0272,2025-06-03,Thursday,Transport,497.81,Yes,Jazzcash,Wagon,Islamabad,Weekly fuel,No
+TXN0274,2025-10-04,Thursday,Transport,379.29,No,Cash,Metro Bus,Saddar,Office commute,Yes
+TXN0279,2025-03-03,Monday,Entertainment,1025.7,Yes,Credit Card,Bowling Arena,Blue Area,Gaming,No
+TXN0280,2025-02-03,Sunday,Transport,199.15,No,Cash,Wagon,Murree Road,Weekly fuel,Yes
+TXN0281,2025-03-03,Monday,Transport,305.58,No,Cash,Local Rickshaw,Islamabad,Late night ride,Yes
+TXN0282,2025-07-04,Monday,Transport,194.51,No,Jazzcash,Wagon,Islamabad,Airport drop,Yes
+TXN0283,2025-12-01,Sunday,Food,507.82,No,Cash,Mcdonald'S,Rawalpindi,Breakfast,No
+TXN0285,2025-02-02,Sunday,Transport,156.22,No,Jazzcash,Careem,Islamabad,Evening out,No
+TXN0287,2025-02-03,Sunday,Food,853.32,Yes,Jazzcash,Imtiaz Store,Saddar,Evening snack,No
+TXN0291,2025-12-03,Wednesday,Entertainment,1177.84,Yes,Debit Card,Spotify,Emporium Mall,Friends hangout,Yes
+TXN0292,2025-08-02,Saturday,Shopping,3041.62,Yes,Credit Card,Imtiaz,Bahria Town,Eid shopping,Yes
+TXN0295,2025-12-01,Sunday,Food,949.96,Yes,Easypaisa,Pizza Hut,Rawalpindi,Grocery shopping,No
+TXN0297,2025-02-01,Thursday,Entertainment,1038.68,Yes,Cash,Emporium Mall,Packages Mall,,No
+TXN0301,2025-04-02,Tuesday,Food,391.13,No,Cash,Pizza Hut,Blue Area,Snacks,No
+TXN0302,2025-10-03,Monday,Entertainment,821.84,No,Credit Card,Nueplex,Packages Mall,Family trip,Yes
+TXN0304,2025-11-01,Saturday,Food,356.59,No,Easypaisa,Subway,Blue Area,Office lunch,No
+TXN0306,2025-03-03,Monday,Food,881.35,Yes,Easypaisa,Carrefour,G-9,Breakfast,No
+TXN0310,2025-10-01,Friday,,548.02,No,Cash,Carrefour,Dha,Evening snack,No
+TXN0314,2025-01-01,Wednesday,Transport,345.23,No,Cash,Careem,Rawalpindi,Market trip,No
+TXN0319,2025-05-01,Sunday,Food,830.81,Yes,Cash,Cheezious,Islamabad,Evening snack,No
+TXN0321,2025-02-04,Wednesday,Shopping,2213.89,Yes,Debit Card,Zara,Bahria Town,Monthly groceries,No
+TXN0327,2025-03-03,Monday,Entertainment,1367.12,Yes,Credit Card,Nueplex,Blue Area,Weekend outing,No
+TXN0328,2025-07-01,Tuesday,Transport,186.33,No,,Fuel Station,Murree Road,Airport drop,Yes
+TXN0331,2025-03-02,Monday,Entertainment,1067.16,Yes,Credit Card,Packages Mall,Blue Area,Gaming,No
+TXN0336,2025-01-01,Wednesday,Entertainment,939.61,No,Jazzcash,Games Area,Emporium Mall,Weekend outing,No
+TXN0340,2025-12-01,Sunday,Food,1098.43,Yes,Easypaisa,Carrefour,Blue Area,Breakfast,No
+TXN0346,2025-02-02,Sunday,Transport,226.52,No,Cash,Indrive,Rawalpindi,Evening out,No
+TXN0350,2025-12-01,Sunday,Food,1098.43,Yes,Easypaisa,Carrefour,Blue Area,Breakfast,No
+TXN0351,2025-04-04,Friday,Entertainment,679.15,No,Cash,Games Area,Islamabad,Monthly subscription,No
+TXN0352,2025-07-04,Monday,Entertainment,343.05,No,Credit Card,Emporium Mall,F-7,Weekend outing,No
+TXN0354,2025-03-03,Monday,Food,992.4,Yes,Cash,Kfc,Islamabad,Evening snack,No
+TXN0357,2025-08-02,Saturday,Shopping,2494.79,Yes,Credit Card,Carrefour,Daraz Online,Eid shopping,No
+TXN0362,2025-01-03,Saturday,Bills,4123.66,Yes,Debit Card,Telenor,Islamabad,Phone recharge,Yes
+TXN0363,2025-04-03,Tuesday,Food,861.78,Yes,Cash,Al-Fatah,G-9,Party food,No
+TXN0364,2025-09-01,Thursday,Transport,462.88,Yes,Jazzcash,Indrive,Saddar,Late night ride,No
+TXN0365,2025-07-01,Tuesday,Transport,112.84,No,Easypaisa,Bykea,Islamabad,,No
+TXN0368,2025-07-02,Friday,Food,568.41,No,Cash,Subway,Saddar,Grocery shopping,Yes
+TXN0369,2025-01-04,Tuesday,Food,477.11,No,Easypaisa,Burns Road,Dha,Breakfast,No
+TXN0374,2025-06-04,Sunday,Transport,468.17,Yes,Cash,Indrive,Islamabad,Market trip,No
+TXN0376,2025-06-04,Sunday,Food,523.06,No,Cash,Nandos,G-9,Office lunch,Yes
+TXN0378,2025-09-01,Thursday,,719.79,No,Cash,Pizza Hut,Saddar,Weekly groceries,No
+TXN0386,2025-04-04,Friday,Entertainment,693.28,No,Debit Card,Games Area,Blue Area,Friends hangout,Yes
+TXN0387,2025-07-04,Monday,Transport,193.36,No,Jazzcash,Uber,Murree Road,Weekly fuel,Yes
+TXN0388,2025-02-01,Thursday,Transport,491.72,Yes,Jazzcash,Careem,Murree Road,Market trip,No
+TXN0396,2025-12-04,Saturday,Shopping,1582.23,No,Debit Card,Alkaram,Islamabad,Clothes,No
+TXN0400,2025-01-04,Tuesday,Food,715.49,No,Easypaisa,Nandos,Blue Area,Grocery shopping,No
+TXN0402,2025-11-02,Tuesday,Food,558.0,No,Jazzcash,Burns Road,G-9,Office lunch,No
+TXN0404,2025-03-04,Thursday,Entertainment,611.21,No,Credit Card,Packages Mall,Emporium Mall,Family trip,No
+TXN0406,2025-09-03,Sunday,Transport,547.58,Yes,Easypaisa,Careem,Airport Road,,Yes
+TXN0417,2025-04-02,Tuesday,Entertainment,623.91,No,Jazzcash,Nueplex,F-7,Weekend outing,No
+TXN0418,2025-02-01,Thursday,Shopping,1392.84,No,Debit Card,Gul Ahmed,Daraz Online,Household items,Yes
+TXN0420,2025-04-04,Friday,Food,902.28,Yes,Cash,Al-Fatah,Rawalpindi,Lunch at work,No
+TXN0425,2025-05-02,Wednesday,Shopping,2776.77,Yes,Credit Card,Daraz,Islamabad,Eid shopping,Yes
+TXN0430,2025-03-01,Friday,Food,828.73,Yes,Debit Card,Subway,Dha,Office lunch,No
+TXN0433,2025-02-03,Sunday,Entertainment,1365.58,Yes,Cash,Bowling Arena,Emporium Mall,Movie night,No
+TXN0436,2025-04-02,Tuesday,Bills,1317.73,No,Debit Card,House Rent,Online,Internet bill,No
+TXN0439,2025-05-02,Wednesday,Food,902.19,Yes,Jazzcash,Pizza Hut,Blue Area,Weekly groceries,No
+TXN0441,2025-04-02,Tuesday,Transport,329.22,No,Easypaisa,Uber,Airport Road,Evening out,Yes
+TXN0442,2025-10-01,Friday,Food,297.18,No,Easypaisa,Nandos,Rawalpindi,Weekly groceries,Yes
+TXN0444,2025-06-01,Monday,Transport,291.81,No,Cash,Wagon,Islamabad,Office commute,Yes
+TXN0445,2025-04-03,Tuesday,Shopping,1406.79,No,Credit Card,Carrefour,Rawalpindi,Household items,No
+TXN0447,2025-02-01,Thursday,Food,378.6,No,Cash,Burns Road,G-9,Weekly groceries,Yes
+TXN0450,2025-07-02,Friday,Shopping,725.91,No,Credit Card,Khaadi,Islamabad,Household items,No
+TXN0451,2025-08-02,Saturday,Food,299.93,No,Cash,Cheezious,Bahria Town,Lunch at work,Yes
+TXN0452,2025-02-01,Thursday,Shopping,1392.84,No,Debit Card,Gul Ahmed,Daraz Online,Household items,Yes
+TXN0457,2025-09-04,Wednesday,Shopping,1253.97,No,Credit Card,Imtiaz,Daraz Online,,No
+TXN0458,2025-05-01,Sunday,Entertainment,1127.96,Yes,Jazzcash,Packages Mall,Blue Area,Monthly subscription,No
+TXN0463,2025-12-04,Saturday,Food,859.6,Yes,Debit Card,Imtiaz Store,Blue Area,Breakfast,Yes
+TXN0465,2025-11-02,Tuesday,Food,339.26,No,Easypaisa,Bakers Inn,Rawalpindi,Breakfast,No
+TXN0471,2025-07-04,Monday,Transport,319.51,No,Cash,Uber,Murree Road,Office commute,No
+TXN0473,2025-05-02,Wednesday,Food,584.71,No,Easypaisa,Tandoor Hut,Rawalpindi,Party food,No
+TXN0475,2025-05-01,Sunday,Food,664.34,No,Easypaisa,Local Dhaba,F-10 Markaz,Breakfast,No
+TXN0476,2025-06-03,Thursday,Entertainment,1077.2,Yes,Jazzcash,,Packages Mall,Monthly subscription,No
+TXN0477,2025-02-01,Thursday,Shopping,1155.67,No,,Alkaram,Islamabad,Clothes,No
+TXN0490,2025-12-02,Wednesday,Entertainment,943.53,No,Cash,Netflix,Packages Mall,,No
+TXN0492,2025-05-04,Saturday,Entertainment,922.35,No,Debit Card,Emporium Mall,Emporium Mall,Weekend outing,No
+TXN0496,2025-12-02,Wednesday,,117.06,No,Easypaisa,Fuel Station,Rawalpindi,Office commute,No
+TXN0499,2025-08-03,Saturday,,891.11,No,Jazzcash,Netflix,Islamabad,Gaming,No
+TXN0500,2025-03-01,Friday,Food,424.2,No,Cash,Kfc,Saddar,Evening snack,No
